@@ -1,0 +1,22 @@
+Các kịch bản test:
+~ DATA_STORING vs PLOT_GRAPH chưa có dữ liệu
+	_click HISTORY 
+		+ Chưa chạy		OK
+		+ Đang chạy		OK
+	_click TIMELINE
+		+ Chưa chạy		OK
+		+ Đang chạy		OK
+~ DATA_STORING vs PLOT_GRAPH đã có dữ liệu lần đầu test
+	_click HISTORY 
+		+ Chưa chạy		OK
+		+ Đang chạy		Chỉ được phép bật trước khi chạy do bị delay để load dữ liệu
+	_click TIMELINE
+		+ Chưa chạy		OK
+		+ Đang chạy		OK
+~ DATA_STORING vs PLOT_GRAPH đã có dữ liệu nhiều lần test
+	_click HISTORY 
+		+ Chưa chạy		OK
+		+ Đang chạy		Chỉ được phép bật trước khi chạy do bị delay để load dữ liệu
+	_click TIMELINE
+		+ Chưa chạy		OK
+		+ Đang chạy		OK

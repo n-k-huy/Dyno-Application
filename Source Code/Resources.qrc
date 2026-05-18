@@ -1,0 +1,41 @@
+<RCC>
+    <qresource prefix="/new">
+        <file>icon/reload_icon.png</file>
+        <file>icon/speedometer.png</file>
+        <file>icon/battery.png</file>
+        <file>icon/safe.png</file>
+        <file>icon/unsafe.png</file>
+        <file>icon/connected.png</file>
+        <file>icon/disconnected.png</file>
+        <file>icon/settings.png</file>
+        <file>icon/read.png</file>
+        <file>icon/write.png</file>
+        <file>icon/dyno.jpg</file>
+        <file>icon/Logo.png</file>
+        <file>icon/loadlevel1.png</file>
+        <file>icon/reset.png</file>
+        <file>icon/Logo_white.png</file>
+        <file>icon/bin.png</file>
+        <file>icon/file.png</file>
+        <file>icon/sort_az.png</file>
+        <file>icon/folder.png</file>
+        <file>icon/load_level_blue.png</file>
+        <file>icon/load_level_border.png</file>
+        <file>icon/connected_green.png</file>
+        <file>icon/disconnect.png</file>
+        <file>icon/safe_green.png</file>
+        <file>icon/settings_silver.png</file>
+        <file>icon/unsafe_red.png</file>
+        <file>icon/Speedometer_bluesky.png</file>
+        <file>icon/arrow-up.png</file>
+        <file>icon/down-arrow.png</file>
+        <file>icon/aml_logo_scale_181.jpg</file>
+        <file>icon/aml_logo_scale_427.jpg</file>
+        <file>icon/browse.png</file>
+        <file>icon/find.png</file>
+        <file>icon/pause.png</file>
+        <file>icon/play.png</file>
+        <file>icon/slow down.png</file>
+        <file>icon/speed up.png</file>
+    </qresource>
+</RCC>

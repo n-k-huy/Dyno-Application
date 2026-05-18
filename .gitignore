@@ -1,0 +1,27 @@
+# Qt Creator local cache
+*.pro.user
+*.pro.user.*
+
+# Build output folders
+build/
+build-*/
+debug/
+release/
+Debug/
+Release/
+
+# Qt generated files
+.qmake.stash
+Makefile
+Makefile.*
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# C/C++ compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
