@@ -26,7 +26,7 @@
 - OOP
 - Qt Framework
 - UART Protocol
-
+---
 ## Architecture/Flow
 ### 1. Data Flow
 ```text
