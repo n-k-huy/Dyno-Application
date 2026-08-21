@@ -16,7 +16,7 @@
 - Show real-time data using charts, gauges, and labels
 - Store test data in `.txt` files
 - Load and replay recorded test data
-- Configủe sensor parameters (current/torque sensor sensitivity)
+- Configure sensor parameters (current/torque sensor sensitivity)
 - Display connection status and safety status
 - Support user interaction history logging
 
